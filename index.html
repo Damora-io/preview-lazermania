@@ -1,0 +1,561 @@
+<!doctype html>
+<!-- Lazer Mania preview, Damora scroll film (references/web/scroll-film.md). The film behind the page is built by
+     scripts/scrollfilm/build_film.py into film/v2/ (owned by the film side). Every price, hour, deal, package and link
+     is read from data/venue.json by lm.js; the JSON-LD and the static address/phone lines are baked from the same file
+     by tools/bake_page.py. Never type a price into this file. -->
+<html lang="en-CA">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lazer Mania | Laser Tag, Arcade &amp; Birthday Parties in Hamilton</title>
+<meta name="description" content="Hamilton's laser tag arena on Upper James: a multi-level blacklight maze, arcade and redemption, birthday parties, group rates and lock-ins.">
+<meta name="theme-color" content="#08080a">
+<link rel="canonical" href="https://lazermania.damora.ca/">
+<meta property="og:url" content="https://lazermania.damora.ca/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lazer Mania">
+<meta property="og:locale" content="en_CA">
+<meta property="og:title" content="Lazer Mania | Laser Tag, Arcade &amp; Birthday Parties in Hamilton">
+<meta property="og:description" content="Lights out on Upper James. Multi-level laser tag, arcade, birthday parties, groups and lock-ins in Hamilton.">
+<!-- SHARE CARD: og-image.jpg from the lights-out still S2 (scripts/scrollfilm/share.py). Make both image urls absolute
+     (https://<host>/og-image.jpg) when the host is fixed: link-preview.py fails a relative one. -->
+<meta property="og:image" content="https://lazermania.damora.ca/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Lazer Mania maze under blacklight with the lights out">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://lazermania.damora.ca/og-image.jpg">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="brand/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- BAKE:jsonld (tools/bake_page.py writes this block from data/venue.json) -->
+<script type="application/ld+json">{"@context":"https://schema.org","@type":["EntertainmentBusiness","AmusementPark"],"name":"Lazer Mania","description":"Hamilton's #1 laser tag + arcade","image":"https://lazermania.damora.ca/og-image.jpg","logo":"https://lazermania.damora.ca/brand/logo.svg","telephone":"+19053838300","email":"info@lazermania.ca","address":{"@type":"PostalAddress","streetAddress":"865 Upper James St, Unit 1","addressLocality":"Hamilton","addressRegion":"ON","postalCode":"L9C 3A3","addressCountry":"CA"},"geo":{"@type":"GeoCoordinates","latitude":43.2267089,"longitude":-79.8812774},"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Sunday"],"opens":"11:00","closes":"23:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":["Friday","Saturday"],"opens":"11:00","closes":"23:59"}],"sameAs":["https://www.instagram.com/lazermaniahamilton/","https://www.facebook.com/LazerManiaHamilton"]}</script>
+<!-- /BAKE:jsonld -->
+<link rel="preload" as="image" href="film/v2/d/f0001.webp" media="(min-aspect-ratio: 1/1)">
+<link rel="preload" as="image" href="film/v2/m/f0001.webp" media="(max-aspect-ratio: 1/1)">
+<link rel="preload" as="fetch" href="data/venue.json" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="fonts/saira-xcond-800.woff2" crossorigin>
+<link rel="stylesheet" href="film.css">
+<link rel="stylesheet" href="lm.css">
+<script>try{var t=localStorage.getItem('sf-theme');if(t)document.documentElement.setAttribute('data-theme',t)}catch(e){}</script>
+</head>
+<body class="filmed">
+<a class="skip" href="#main">Skip to the content</a>
+
+<!-- THE FILM: film/v2, built by build_film.py (8 places, 7 clips: F1 hero S1 lit maze to S2 lights out, F2 ramp to the
+     base target, F3 into the vesting room, F4 arcade, F5 party floor, F6 arena after midnight, F7 the neon badge).
+     data-n and data-clips are the values build_film.py printed for v1. A re-cut goes in film/v2 with its own values. -->
+<div class="film" data-film data-src="film/v2/{set}/f{n}.webp" data-n="408" data-clips="0-119,120-167,168-215,216-263,264-311,312-359,360-407" data-phone="(max-aspect-ratio: 1/1)">
+  <picture>
+    <source media="(max-aspect-ratio: 1/1)" srcset="film/v2/m/f0001.webp">
+    <img class="poster" src="film/v2/d/f0001.webp" alt="An illustrated film of the Lazer Mania arena: the multi-level maze under house lights goes dark to blacklight and laser beams, then moves through the vesting room, the arcade, the party floor and the arena after midnight to the glowing atom logo." fetchpriority="high">
+  </picture>
+  <canvas aria-hidden="true"></canvas>
+  <div class="shade" aria-hidden="true"></div>
+</div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="Lazer Mania, home"><svg class="lm-logo" viewBox="-130 -92 1616 284" aria-hidden="true"><use href="brand/sprite.svg#lm-logo" x="-130" y="-92" width="1616" height="284"/></svg></a>
+    <nav class="nav" aria-label="Main">
+      <a href="#laser-tag">Laser tag</a><a href="#this-week">This week</a><a href="#arcade">Arcade</a><a href="#parties">Parties</a><a href="#groups">Groups</a><a href="#visit">Visit</a>
+    </nav>
+    <span class="open-pill" data-open-pill hidden><i></i><b data-open-short></b></span>
+    <button class="btn btn-red btn-sm head-book" type="button" data-open-sheet="book">Book a party</button>
+    <button class="theme" type="button" aria-label="Switch light or dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+    <button class="menu-btn" type="button" data-open-menu aria-label="Open the menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="square"/></svg></button>
+  </div>
+</header>
+
+<main id="main">
+  <!-- HERO: clip 1, house lights to lights out, camera still -->
+  <section class="hero" data-film-hero data-payoff-scope aria-label="Laser tag in Hamilton">
+    <div class="stage" data-scroll-hero>
+      <div class="hero-words">
+        <div class="copy copy-a" data-film-out>
+          <span class="tag">865 Upper James &middot; Hamilton</span>
+          <h1>Hamilton&rsquo;s laser tag arena</h1>
+          <p>A multi-level blacklight maze for up to <span data-v="laser_tag.max_players">40</span> players a game. Arcade, parties and lock-ins under one roof.</p>
+        </div>
+        <div class="copy copy-b" data-film-in data-in-at="0.7" data-payoff="" data-payoff-class="in" data-payoff-name="hero payoff">
+          <span class="tag">Lights out</span>
+          <h2>Game <em>on.</em></h2>
+        </div>
+      </div>
+      <div class="bookcard" role="group" aria-label="Book">
+        <div class="bc-actions">
+          <button class="btn btn-red" type="button" data-open-sheet="book">Book a party</button>
+          <a class="btn btn-ghost" href="#laser-tag">Play laser tag</a>
+        </div>
+        <a class="bc-today" href="#this-week" data-today-link><span class="mono">Today</span> <b data-today-name>This week&rsquo;s deals</b> <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="meter" aria-hidden="true"><i data-film-meter></i></div>
+    </div>
+  </section>
+
+  <!-- HOLD over S2: tonight -->
+  <section class="hold" aria-label="Today at Lazer Mania"><div class="wrap"><div class="plate plate-tonight reveal">
+    <div class="tonight">
+      <div class="t-status">
+        <span class="tag" data-daypart>Today</span>
+        <p class="status-line" data-status-line>Open daily from 11 am</p>
+        <p class="t-hours" data-today-hours></p>
+      </div>
+      <dl class="stats" data-render="stats"></dl>
+    </div>
+  </div></div></section>
+
+  <!-- CHAPTER 2: clip 2, follow a beam up the ramp to the base target. Laser tag. -->
+  <section aria-label="Laser tag">
+    <div class="film-chap" data-tr="2">
+      <span class="kin" aria-hidden="true">Game on</span>
+      <div class="wrap"><div class="fc" id="laser-tag">
+        <span class="tag">Laser tag</span>
+        <h2 class="h2">Step into a real&#8209;life <em>video game.</em></h2>
+        <p class="lede">Ramps, multiple levels and visible beams. Your team, your phaser, the other team&rsquo;s base.</p>
+      </div></div>
+    </div>
+    <div class="hold"><div class="wrap"><div class="plate plate-bleed">
+      <div class="sec-head">
+        <span class="tag">How a game works</span>
+        <h3 class="h3">Four steps, about <span data-v="laser_tag.game_minutes">20-25</span> minutes</h3>
+      </div>
+      <ol class="path reveal" data-path>
+        <li><span class="node">01</span><h4>The briefing</h4><p>Every player is briefed on the rules and the best moves before the doors open.</p></li>
+        <li><span class="node">02</span><h4>Gear up</h4><p>A phaser and a computerized vest, one size fits all. Each vest has its own name so you can find your team.</p></li>
+        <li><span class="node">03</span><h4>The mission</h4><p>Tag the other players and their base. The computer counts every hit for you and your team.</p></li>
+        <li><span class="node">04</span><h4>The score</h4><p>Most points wins. You walk out with your own score sheet.</p></li>
+      </ol>
+      <div class="split">
+        <div>
+          <span class="tag">Game prices</span>
+          <ul class="price-list" data-render="games"></ul>
+          <p class="fine" data-v="laser_tag.min_age_note"></p>
+        </div>
+        <div class="member" data-render="membership"></div>
+      </div>
+      <p class="fine">All prices plus tax. Prices subject to change. Walk-ins welcome; groups of 10 or more, book ahead.</p>
+    </div></div></div>
+  </section>
+
+  <!-- CHAPTER 3: clip 3, push into the target's flash, into the vesting room. This week. -->
+  <section aria-label="This week">
+    <div class="film-chap" data-tr="3">
+      <span class="kin" aria-hidden="true">Gear up</span>
+      <div class="wrap"><div class="fc" id="this-week">
+        <span class="tag">This week</span>
+        <h2 class="h2">Gear up. <em>Pick your night.</em></h2>
+        <p class="lede">Three nights a week, the game costs less.</p>
+      </div></div>
+    </div>
+    <div class="hold"><div class="wrap"><div class="plate plate-bleed">
+      <div class="deals" data-render="deals"></div>
+      <p class="fine" data-today-note></p>
+      <p class="fine">Deals cannot be combined with any other offer. Games are not refundable or transferable.</p>
+    </div></div></div>
+  </section>
+
+  <!-- CHAPTER 4: clip 4, the flash turns into arcade lights. Arcade and redemption, plus the real photos. -->
+  <section aria-label="Arcade and redemption">
+    <div class="film-chap" data-tr="4">
+      <span class="kin" aria-hidden="true">Play</span>
+      <div class="wrap"><div class="fc" id="arcade">
+        <span class="tag">Arcade &amp; redemption</span>
+        <h2 class="h2">Play for <em>tickets.</em></h2>
+        <p class="lede">Video, arcade and redemption games. Win tickets, trade them for prizes at the counter.</p>
+      </div></div>
+    </div>
+    <div class="hold"><div class="wrap"><div class="plate plate-bleed">
+      <div class="arcade-row">
+        <div>
+          <span class="tag">Between games</span>
+          <p class="lede lede-plate">You won&rsquo;t find a mix of video, arcade and redemption games like this anywhere else in town. Racers, air hockey, ticket games and the leaderboard screens.</p>
+          <p class="fine">Prizes from the redemption counter are final sale.</p>
+        </div>
+      </div>
+      <div class="strip-head" id="real-place">
+        <div>
+          <span class="tag">The real place</span>
+          <h3 class="h3">Photos from Upper James</h3>
+          <p class="fine truth">These are real photos of Lazer Mania. The film behind this page is an illustration.</p>
+        </div>
+        <div class="strip-ctl">
+          <span class="count" aria-live="polite"><b data-strip-at>1</b> / <span data-strip-n>1</span></span>
+          <button type="button" data-strip="-1" aria-label="Previous photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M15 5l-7 7 7 7"/></svg></button>
+          <button type="button" data-strip="1" aria-label="Next photo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 5l7 7-7 7"/></svg></button>
+        </div>
+      </div>
+      <div class="strip" tabindex="0" role="group" aria-label="Real photos of Lazer Mania">
+        <figure><img src="img/real-door.webp" alt="The Lazer Tag Arena door, zebra stripes and graffiti" loading="lazy" width="720" height="900"><figcaption>The arena door</figcaption></figure>
+        <figure><img src="img/real-maze-red.webp" alt="Red stone walls and blue brick in the maze under blacklight" loading="lazy" width="720" height="900"><figcaption>Red sector</figcaption></figure>
+        <figure><img src="img/real-castle.webp" alt="The castle wall, arch tunnel and pyramid roof in the arena" loading="lazy" width="720" height="900"><figcaption>The castle</figcaption></figure>
+        <figure><img src="img/real-sector-5.webp" alt="The Sector 5 door in a cyan brick wall" loading="lazy" width="720" height="900"><figcaption>Sector 5</figcaption></figure>
+        <figure><img src="img/real-mission-complete.webp" alt="A phaser screen after a game: Mission complete, rank and score" loading="lazy" width="720" height="900"><figcaption>Mission complete</figcaption></figure>
+        <figure><img src="img/real-shield.webp" alt="A phaser screen showing Shield Active" loading="lazy" width="720" height="900"><figcaption>Shield active</figcaption></figure>
+        <figure><img src="img/real-arcade.webp" alt="The arcade floor with redemption games and track lights" loading="lazy" width="720" height="900"><figcaption>The arcade</figcaption></figure>
+        <figure><img src="img/real-racers.webp" alt="Two sit-down Drift racing games" loading="lazy" width="720" height="900"><figcaption>Racers</figcaption></figure>
+        <figure><img src="img/real-tokens.webp" alt="The Ticket Station and Tokens machines" loading="lazy" width="720" height="900"><figcaption>Tokens &amp; tickets</figcaption></figure>
+      </div>
+    </div></div></div>
+  </section>
+
+  <!-- CHAPTER 5: clip 5, a stream of tickets over the lens onto the light-up dance floor. Birthday parties. -->
+  <section aria-label="Birthday parties">
+    <div class="film-chap" data-tr="5">
+      <span class="kin" aria-hidden="true">Party</span>
+      <div class="wrap"><div class="fc" id="parties">
+        <span class="tag">Birthday parties</span>
+        <h2 class="h2">The party they&rsquo;ll <em>talk about.</em></h2>
+        <p class="lede">Two missions of laser tag and the party room to yourselves. Pick a package, see the price, book it.</p>
+      </div></div>
+    </div>
+    <div class="hold"><div class="wrap"><div class="plate plate-bleed">
+      <div class="sec-head" id="packages">
+        <span class="tag">Every package includes</span>
+        <ul class="includes" data-render="includes"></ul>
+      </div>
+      <div class="packages" data-render="packages"></div>
+
+      <div class="builder" id="price-builder">
+        <div class="b-head">
+          <span class="tag">Party price builder</span>
+          <h3 class="h3">What will it cost?</h3>
+        </div>
+        <form class="b-form" data-builder novalidate>
+          <fieldset class="b-pkgs">
+            <legend class="mono">Package</legend>
+            <div class="seg" data-render="builder-pkgs"></div>
+          </fieldset>
+          <div class="b-guests">
+            <label class="mono" for="b-guests">Guests</label>
+            <div class="stepper">
+              <button type="button" data-step-guests="-1" aria-label="One guest fewer">&minus;</button>
+              <input id="b-guests" name="guests" type="number" inputmode="numeric" min="10" max="30" value="12">
+              <button type="button" data-step-guests="1" aria-label="One guest more">+</button>
+            </div>
+            <p class="fine" data-guest-note></p>
+          </div>
+          <label class="check"><input type="checkbox" name="loot"> <span>Add loot bags <span data-loot-price></span></span></label>
+        </form>
+        <div class="readout" aria-live="polite" data-readout></div>
+        <div class="b-actions" data-b-actions></div>
+        <p class="fine" data-deposit-note></p>
+      </div>
+
+      <div class="invite-cta">
+        <div>
+          <span class="tag">Invitations</span>
+          <h3 class="h3">Make the invites in a minute</h3>
+          <p>Pick a neon background, add the date and the RSVP, then download, share or add it to a calendar.</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-open-invite>Make an invitation</button>
+      </div>
+      <p class="fine">A week before the party our coordinator calls to confirm the head count; that number is charged on the day. Online booking does not hold a specific room. All prices plus tax, subject to change.</p>
+    </div></div></div>
+  </section>
+
+  <!-- CHAPTER 6: clip 6, candle glow into the dark arena after midnight. Groups and events. -->
+  <section aria-label="Groups and events">
+    <div class="film-chap" data-tr="6">
+      <span class="kin" aria-hidden="true">After dark</span>
+      <div class="wrap"><div class="fc" id="groups">
+        <span class="tag">Groups &amp; events</span>
+        <h2 class="h2">Bring the <em>whole crew.</em></h2>
+        <p class="lede">Teams, classes, offices and youth groups. Or take the arena after midnight.</p>
+      </div></div>
+    </div>
+    <div class="hold"><div class="wrap"><div class="plate plate-bleed">
+      <div class="tabs" role="tablist" aria-label="Group types" data-tabs>
+        <button role="tab" id="tab-rates" aria-controls="p-rates" aria-selected="true" data-tab="group-rates">Group rates</button>
+        <button role="tab" id="tab-corp" aria-controls="p-corp" aria-selected="false" tabindex="-1" data-tab="corporate-events">Corporate</button>
+        <button role="tab" id="tab-lock" aria-controls="p-lock" aria-selected="false" tabindex="-1" data-tab="lock-ins">Lock-ins</button>
+        <button role="tab" id="tab-school" aria-controls="p-school" aria-selected="false" tabindex="-1" data-tab="school-field-trips">Schools</button>
+        <button role="tab" id="tab-sports" aria-controls="p-sports" aria-selected="false" tabindex="-1" data-tab="sports-teams">Sports teams</button>
+        <button role="tab" id="tab-youth" aria-controls="p-youth" aria-selected="false" tabindex="-1" data-tab="youth-groups">Youth groups</button>
+        <button role="tab" id="tab-fund" aria-controls="p-fund" aria-selected="false" tabindex="-1" data-tab="fund-raising">Fundraising</button>
+      </div>
+      <div class="panel" role="tabpanel" id="p-rates" aria-labelledby="tab-rates">
+        <h3 class="h3">Group rates</h3>
+        <ul class="rate-list" data-render="group-rates"></ul>
+        <p class="fine" data-v="groups.rates_note"></p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-corp" aria-labelledby="tab-corp" hidden>
+        <h3 class="h3">Corporate events</h3>
+        <p>Looking for somewhere new for the next staff day? Take the team into the maze. Choose the Mega package or ask us to build one for you.</p>
+        <div data-render="corporate"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-lock" aria-labelledby="tab-lock" hidden>
+        <h3 class="h3">Lock-ins</h3>
+        <p>Private after-hours rentals: play laser tag all night in exclusive game modes, with pizza and drinks in a party room.</p>
+        <div data-render="lockins"></div>
+      </div>
+      <div class="panel" role="tabpanel" id="p-school" aria-labelledby="tab-school" hidden>
+        <h3 class="h3">School field trips</h3>
+        <p>Lazer Mania has hosted Hamilton schools for years. Bring a business or marketing class for a talk on the history of laser tag and family fun centres, and how we plan, advertise and use social media. Then the game: real teamwork, healthy competition and strategy.</p>
+        <p>Choose any of our group rates, or let a party planner build a package for your class.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-sports" aria-labelledby="tab-sports" hidden>
+        <h3 class="h3">Sports teams</h3>
+        <p>Finish the season with laser tag. A season-end party here is team building that feels like a game: healthy competition, good communication and a choice of game modes.</p>
+        <p>Our party planners will find the option that suits your team.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-youth" aria-labelledby="tab-youth" hidden>
+        <h3 class="h3">Youth groups</h3>
+        <p>Laser tag builds teamwork without anyone calling it that. Healthy competition, communication and strategy, with a choice of game modes.</p>
+        <p>Youth groups get our group rates.</p>
+      </div>
+      <div class="panel" role="tabpanel" id="p-fund" aria-labelledby="tab-fund" hidden>
+        <h3 class="h3">Fundraising</h3>
+        <p>Raising money for a school, a team, a club or a non-profit? Get your people together for a night in the arena. We supply the venue to make it a hit.</p>
+      </div>
+      <div class="ctas">
+        <a class="btn btn-red" data-tel href="tel:+19053838300">Call <span data-v="phone_display">(905) 383-8300</span></a>
+        <a class="btn btn-ghost" href="#contact">Send us a message</a>
+      </div>
+    </div></div></div>
+  </section>
+
+  <!-- CHAPTER 7: clip 7, push into a base light onto the logo wall. Visit, gift cards, FAQ, contact. -->
+  <section aria-label="Visit">
+    <div class="film-chap" data-tr="7">
+      <span class="kin" aria-hidden="true">The glow</span>
+      <div class="wrap"><div class="fc" id="visit">
+        <span class="tag">Visit</span>
+        <h2 class="h2">Find the glow on <em>Upper James.</em></h2>
+        <p class="lede">Open seven days a week. Walk in and play, or book ahead for ten or more.</p>
+      </div></div>
+    </div>
+    <div class="hold"><div class="wrap">
+      <div class="plate plate-bleed visit">
+        <div class="v-info">
+          <div class="v-block">
+            <span class="tag">Hours</span>
+            <p class="status-line" data-status-line>Open daily from 11 am</p>
+            <table class="hours" data-render="hours"><caption class="sr">Opening hours</caption></table>
+          </div>
+          <div class="v-block">
+            <span class="tag">Address</span>
+            <address data-bake="address">865 Upper James St, Unit 1<br>Hamilton, ON L9C 3A3</address>
+            <div class="ctas">
+              <a class="btn btn-red" data-directions href="https://www.google.com/maps/dir/?api=1&amp;destination=43.2267089%2C-79.8812774" target="_blank" rel="noopener">Directions</a>
+              <a class="btn btn-ghost" data-tel href="tel:+19053838300">Call <span data-v="phone_display">(905) 383-8300</span></a>
+            </div>
+            <p class="contact-lines"><a data-mail href="mailto:info@lazermania.ca"><span data-v="email">info@lazermania.ca</span></a></p>
+            <p class="social"><a data-social="instagram" href="https://www.instagram.com/lazermaniahamilton/" target="_blank" rel="noopener">Instagram</a><a data-social="facebook" href="https://www.facebook.com/LazerManiaHamilton" target="_blank" rel="noopener">Facebook</a></p>
+          </div>
+        </div>
+        <div class="v-media">
+          <div class="map" data-map>
+            <button class="map-load" type="button" data-map-load>Show the map</button>
+          </div>
+          <figure class="storefront"><img src="img/real-storefront.webp" alt="The Lazer Mania sign over the storefront on Upper James" loading="lazy" width="1200" height="426"><figcaption class="fine">The storefront, 865 Upper James.</figcaption></figure>
+        </div>
+      </div>
+
+      <div class="plate plate-bleed gift" id="gift-cards">
+        <div>
+          <span class="tag">E-gift cards</span>
+          <h3 class="h3">A game night, gift-wrapped</h3>
+          <p>Buy one online, pick a value below.</p>
+          <ul class="chips" data-render="gift-values" aria-label="Card values"></ul>
+        </div>
+        <div class="gift-actions">
+          <button class="btn btn-red" type="button" data-open-sheet="gift">Buy an e-gift card</button>
+          <a class="fine" data-gift-link href="https://lazermania.lilypadpos.app/public/onlineproductsales/sales1.php?ptid=22" target="_blank" rel="noopener">Or open the gift card store in a new tab</a>
+        </div>
+      </div>
+
+      <div class="plate plate-bleed faq" id="faqs">
+        <span class="tag">FAQ</span>
+        <h3 class="h3">Good to know</h3>
+        <div class="faq-list" data-render="faq"></div>
+      </div>
+
+      <div class="plate plate-bleed contact" id="contact">
+        <div class="c-head">
+          <span class="tag">Contact</span>
+          <h3 class="h3">Send us a message</h3>
+          <p>Parties, groups, lock-ins or a question. For today, call us: it&rsquo;s faster.</p>
+        </div>
+        <form class="form" data-form="contact" novalidate>
+          <div class="row2">
+            <label>Name <input name="name" autocomplete="name" required></label>
+            <label>Email <input name="email" type="email" autocomplete="email" required></label>
+          </div>
+          <div class="row2">
+            <label>Phone <span class="opt">optional</span> <input name="phone" type="tel" autocomplete="tel"></label>
+            <label>About <select name="subject" required>
+              <option value="">Pick one</option><option>Birthday party</option><option>Group or corporate event</option><option>Lock-in</option><option>School or team</option><option>Gift cards</option><option>Something else</option>
+            </select></label>
+          </div>
+          <label>Message <textarea name="message" rows="4" required></textarea></label>
+          <p class="preview-note" role="note"><b>Preview:</b> messages are not sent yet. This form checks your details and keeps a copy on this device only.</p>
+          <div class="f-actions"><button class="btn btn-red" type="submit">Send</button></div>
+          <p class="f-status" data-form-status aria-live="polite"></p>
+        </form>
+      </div>
+
+      <div class="plate plate-bleed jobs" id="employment">
+        <div>
+          <span class="tag">Work here</span>
+          <h3 class="h3">Join the crew</h3>
+          <p>Send your details and we&rsquo;ll be in touch.</p>
+        </div>
+        <button class="btn btn-ghost" type="button" data-open-jobs>Apply</button>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="end" aria-label="Book">
+    <div class="wrap">
+      <span class="tag">865 Upper James &middot; Hamilton</span>
+      <h2>See you in the <em>arena.</em></h2>
+      <div class="ctas"><button class="btn btn-red" type="button" data-open-sheet="book">Book a party</button><a class="btn btn-ghost btn-on-film" data-tel href="tel:+19053838300">Call <span data-v="phone_display">(905) 383-8300</span></a></div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="f-brand">
+      <svg class="lm-logo" viewBox="-130 -92 1616 284" role="img" aria-label="Lazer Mania"><use href="brand/sprite.svg#lm-logo" x="-130" y="-92" width="1616" height="284"/></svg>
+      <p data-bake="nap">865 Upper James St, Unit 1, Hamilton, ON L9C 3A3 &middot; <a data-tel href="tel:+19053838300"><span data-v="phone_display">(905) 383-8300</span></a> &middot; <a data-mail href="mailto:info@lazermania.ca"><span data-v="email">info@lazermania.ca</span></a></p>
+    </div>
+    <nav class="f-nav" aria-label="Footer">
+      <a href="#laser-tag">Laser tag</a><a href="#this-week">Deals</a><a href="#arcade">Arcade</a><a href="#parties">Parties</a><a href="#groups">Groups</a><a href="#gift-cards">Gift cards</a><a href="#faqs">FAQ</a><a href="#employment">Jobs</a><a href="privacy.html">Privacy</a>
+    </nav>
+    <div class="f-base">
+      <span>&copy; <span data-year>2026</span> Lazer Mania. Prices plus tax, subject to change.</span>
+      <span class="social"><a data-social="instagram" href="https://www.instagram.com/lazermaniahamilton/" target="_blank" rel="noopener">Instagram</a><a data-social="facebook" href="https://www.facebook.com/LazerManiaHamilton" target="_blank" rel="noopener">Facebook</a></span>
+      <a class="powered" href="https://damora.ca" target="_blank" rel="noopener"><span>Powered by</span><i role="img" aria-label="Damora"></i></a>
+    </div>
+  </div>
+</footer>
+
+<!-- phones: the sticky Book pill -->
+<div class="pill-bar" data-pill-bar>
+  <button class="btn btn-red" type="button" data-open-sheet="book">Book a party</button>
+  <a class="btn btn-dark" data-tel href="tel:+19053838300" aria-label="Call Lazer Mania">Call</a>
+</div>
+
+<!-- SHEETS: LilyPad booking and gift cards. The iframe loads only when the sheet opens. -->
+<dialog class="sheet" id="sheet-book" data-sheet="book" aria-labelledby="sheet-book-title">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <div><span class="tag">Book a party</span><h2 id="sheet-book-title" class="sheet-title">Party booking</h2></div>
+      <form method="dialog"><button class="close" type="submit" aria-label="Close the booking">Close</button></form>
+    </div>
+    <p class="sheet-note" data-book-summary></p>
+    <div class="frame-box"><iframe title="Lazer Mania party booking (LilyPad)" data-frame="party_booking" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="frame-wait" data-frame-wait>Loading the booking system&hellip;</p></div>
+    <p class="sheet-foot"><a data-frame-link="party_booking" href="https://lazermania.lilypadpos.app/public/onlinebooking/step1.php" target="_blank" rel="noopener">Open the booking in a new tab</a><span>Ultimate, Mega and parties over the online limit: <a data-tel href="tel:+19053838300">call us</a>.</span></p>
+  </div>
+</dialog>
+<dialog class="sheet" id="sheet-gift" data-sheet="gift" aria-labelledby="sheet-gift-title">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <div><span class="tag">E-gift cards</span><h2 id="sheet-gift-title" class="sheet-title">Buy an e-gift card</h2></div>
+      <form method="dialog"><button class="close" type="submit" aria-label="Close the gift card store">Close</button></form>
+    </div>
+    <div class="frame-box"><iframe title="Lazer Mania e-gift cards (LilyPad)" data-frame="gift_cards" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe><p class="frame-wait" data-frame-wait>Loading the gift card store&hellip;</p></div>
+    <p class="sheet-foot"><a data-frame-link="gift_cards" href="https://lazermania.lilypadpos.app/public/onlineproductsales/sales1.php?ptid=22" target="_blank" rel="noopener">Open the gift card store in a new tab</a></p>
+  </div>
+</dialog>
+
+<!-- INVITATION MAKER: everything stays in the browser -->
+<dialog class="sheet sheet-form" id="sheet-invite" aria-labelledby="sheet-invite-title">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <div><span class="tag">Invitations</span><h2 id="sheet-invite-title" class="sheet-title">Make an invitation</h2></div>
+      <form method="dialog"><button class="close" type="button" data-close aria-label="Close the invitation maker">Close</button></form>
+    </div>
+    <form class="form invite-form" data-invite-form novalidate>
+      <div class="inv-step" data-step="1">
+        <fieldset class="bg-pick">
+          <legend class="mono">Background</legend>
+          <label><input type="radio" name="bg" value="beams" checked><span class="swatch sw-beams"></span><span>Beams</span></label>
+          <label><input type="radio" name="bg" value="maze"><span class="swatch sw-maze"></span><span>Maze</span></label>
+          <label><input type="radio" name="bg" value="atom"><span class="swatch sw-atom"></span><span>Atom</span></label>
+        </fieldset>
+        <label>What are we celebrating? <input name="what" maxlength="48" placeholder="Maya&rsquo;s 9th birthday" required></label>
+        <div class="row3">
+          <label>Party date <input name="date" type="date" required></label>
+          <label>Check-in <input name="start" type="time" value="14:00" step="900" required></label>
+          <label>Ends <input name="end" type="time" value="15:45" step="900" required></label>
+        </div>
+        <div class="row2">
+          <label>RSVP to <input name="rsvp" maxlength="32" autocomplete="given-name" placeholder="First name" required></label>
+          <label>RSVP phone <input name="phone" type="tel" autocomplete="tel" required></label>
+        </div>
+        <p class="fine">Nothing you type here leaves this device.</p>
+      </div>
+      <div class="invite-out" data-step="2" hidden>
+        <canvas class="invite-canvas" width="1080" height="1350" aria-hidden="true"></canvas>
+        <p class="sr" data-invite-alt aria-live="polite"></p>
+      </div>
+      <p class="f-status" data-invite-status aria-live="polite"></p>
+      <div class="f-actions invite-actions">
+        <button class="btn btn-red" type="submit" data-inv-main>Make the invite</button>
+        <button class="btn btn-ghost" type="button" data-inv="share" hidden>Share</button>
+        <button class="btn btn-ghost" type="button" data-inv="ics" hidden>Add to calendar</button>
+        <button class="btn btn-link" type="button" data-inv="edit" hidden>Edit</button>
+      </div>
+    </form>
+  </div>
+</dialog>
+
+<!-- JOBS -->
+<dialog class="sheet sheet-form" id="sheet-jobs" aria-labelledby="sheet-jobs-title">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <div><span class="tag">Work here</span><h2 id="sheet-jobs-title" class="sheet-title">Apply to Lazer Mania</h2></div>
+      <form method="dialog"><button class="close" type="button" data-close aria-label="Close the job form">Close</button></form>
+    </div>
+    <form class="form" data-form="jobs" data-step="1" novalidate>
+      <div class="row2">
+        <label>Name <input name="name" autocomplete="name" required></label>
+        <label>Email <input name="email" type="email" autocomplete="email" required></label>
+      </div>
+      <div class="row2">
+        <label>Phone <input name="phone" type="tel" autocomplete="tel" required></label>
+        <label>When can you work? <input name="availability" placeholder="Weekends, after school, evenings"></label>
+      </div>
+      <label>Resume <span class="opt">optional, PDF or Word</span> <input name="resume" type="file" accept=".pdf,.doc,.docx"></label>
+      <label>Message <span class="opt">optional</span> <textarea name="message" rows="3"></textarea></label>
+      <p class="preview-note" role="note"><b>Preview:</b> applications are not sent yet. This form checks your details and keeps a copy on this device only; a resume file stays on your device.</p>
+      <div class="f-actions"><button class="btn btn-red" type="submit">Send application</button></div>
+      <p class="f-status" data-form-status aria-live="polite"></p>
+    </form>
+  </div>
+</dialog>
+
+<!-- PHONE MENU -->
+<dialog class="sheet sheet-menu" id="sheet-menu" aria-label="Menu">
+  <div class="sheet-in">
+    <div class="sheet-head">
+      <svg class="lm-logo" viewBox="-130 -92 1616 284" aria-hidden="true"><use href="brand/sprite.svg#lm-logo" x="-130" y="-92" width="1616" height="284"/></svg>
+      <form method="dialog"><button class="close" type="submit" aria-label="Close the menu">Close</button></form>
+    </div>
+    <nav class="menu-nav" aria-label="Menu" data-menu-nav>
+      <a href="#laser-tag"><span class="mono">01</span>Laser tag</a>
+      <a href="#this-week"><span class="mono">02</span>This week</a>
+      <a href="#arcade"><span class="mono">03</span>Arcade</a>
+      <a href="#parties"><span class="mono">04</span>Parties</a>
+      <a href="#groups"><span class="mono">05</span>Groups</a>
+      <a href="#visit"><span class="mono">06</span>Visit</a>
+      <a href="#gift-cards"><span class="mono">07</span>Gift cards</a>
+      <a href="#contact"><span class="mono">08</span>Contact</a>
+    </nav>
+    <p class="status-line" data-status-line>Open daily from 11 am</p>
+  </div>
+</dialog>
+
+<div class="sight" aria-hidden="true"></div>
+<canvas class="beams" aria-hidden="true"></canvas>
+
+<script src="film-engine.js"></script>
+<script src="site.js"></script>
+<script src="lm.js"></script>
+</body>
+</html>

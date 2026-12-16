@@ -1,0 +1,77 @@
+{
+  "_source": "lazermania.ca, copied 2026-12-16. All prices plus tax, subject to change. Conflicts listed under _owner_questions are NOT resolved here: the site shows the main-page value until the owner answers.",
+  "name": "Lazer Mania",
+  "tagline": "Hamilton's #1 laser tag + arcade",
+  "address": { "street": "865 Upper James St, Unit 1", "city": "Hamilton", "region": "ON", "postal": "L9C 3A3", "country": "CA", "lat": 43.2267089, "lng": -79.8812774 },
+  "phone": "+19053838300",
+  "phone_display": "(905) 383-8300",
+  "email": "info@lazermania.ca",
+  "social": {
+    "instagram": "https://www.instagram.com/lazermaniahamilton/",
+    "facebook": "https://www.facebook.com/LazerManiaHamilton"
+  },
+  "hours": {
+    "mon": ["11:00", "23:00"],
+    "tue": ["11:00", "23:00"],
+    "wed": ["11:00", "23:00"],
+    "thu": ["11:00", "23:00"],
+    "fri": ["11:00", "24:00"],
+    "sat": ["11:00", "24:00"],
+    "sun": ["11:00", "23:00"]
+  },
+  "lilypad": {
+    "party_booking": "https://lazermania.lilypadpos.app/public/onlinebooking/step1.php",
+    "gift_cards": "https://lazermania.lilypadpos.app/public/onlineproductsales/sales1.php?ptid=22",
+    "gift_card_values": [20, 25, 30, 40, 50, 75, 100, 200],
+    "online_party_max_guests": 24
+  },
+  "laser_tag": {
+    "game_minutes": "20-25",
+    "max_players": 40,
+    "teams": 3,
+    "min_age_note": "Ages 5 and up; kids must wear the vest on their own",
+    "games": [
+      { "label": "1 game", "price": 10 },
+      { "label": "2 games", "price": 20 },
+      { "label": "3 games", "price": 25 }
+    ],
+    "membership": { "price": 30, "lifetime": true, "perks": ["Lower game price for life", "Personalized ID button", "Special game modes", "Ranked play"] }
+  },
+  "deals": [
+    { "day": "mon", "name": "Mega Mondays", "line": "4 games of laser tag for $20", "note": "Not on public or school holidays (e.g. March Break)", "slug": "mega-mondays" },
+    { "day": "tue", "name": "$4.50 Tuesdays", "line": "Half-price laser tag: 1 game $4.50 per person", "slug": "4-50-tuesdays" },
+    { "day": "wed", "name": "Member Night Wednesdays", "line": "3 games for $10 with your Lazer Mania membership", "note": "Lifetime membership $30 in store", "slug": "member-night-wednesdays" }
+  ],
+  "parties": {
+    "min_guests": 10,
+    "room_minutes": 105,
+    "deposit": 200,
+    "deposit_note": "Non-refundable; reschedule free",
+    "loot_bag_pp": 8,
+    "includes_all": ["Two missions of laser tag", "Party room to yourselves for 1 h 45 min", "Plates, napkins, forks and cleanup", "Invitations"],
+    "packages": [
+      { "id": "basic", "name": "Basic", "pp": 30, "min_total": 300, "book": "online", "extras": [] },
+      { "id": "supreme", "name": "Supreme", "pp": 35, "min_total": 350, "book": "online", "extras": ["Pizza", "Juice box or water"] },
+      { "id": "ultimate", "name": "Ultimate", "pp": 45, "min_total": 450, "book": "call", "extras": ["Pizza", "Juice box or water", "Personalized birthday cake (chocolate or vanilla)", "Loot bags"] },
+      { "id": "mega", "name": "Mega", "pp": null, "min_total": null, "book": "call", "max_guests": 30, "when": "Mon-Thu regular hours; Fri-Sun after 6 pm", "extras": ["3 exclusive games of laser tag", "5 pizzas (pepperoni or cheese)", "1 drink per person"] }
+    ]
+  },
+  "groups": {
+    "rates": [
+      { "guests": "10-14", "pp": 19 },
+      { "guests": "15-19", "pp": 18 },
+      { "guests": "20+", "pp": 17 }
+    ],
+    "rates_note": "2 games of laser tag per person; paid in one transaction",
+    "kinds": ["corporate-events", "school-field-trips", "sports-teams", "youth-groups", "fund-raising"],
+    "corporate_mega": { "mon_thu": 650, "fri_sun": 700, "deposit": 200, "max_guests": 30 }
+  },
+  "lock_ins": { "hours": "12 am - 3 am", "min_players": 25, "pp": 50, "deposit": 500, "includes": ["Unlimited laser tag", "Exclusive game modes", "Pizza and drinks"] },
+  "tax_rate": 0.13,
+  "_owner_questions": [
+    "Party deposit: $200 non-refundable (packages page) vs $100 within 48 h (FAQ)",
+    "Minimum age: 5+ (laser tag page) vs 6+ (FAQ)",
+    "Mega party up to 30 guests, but LilyPad online booking stops at 24",
+    "Membership: 'save $3.50 per 2-game price' vs '$5.50 per game'"
+  ]
+}
